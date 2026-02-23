@@ -1,0 +1,110 @@
+* {
+    font-family: 'Outfit', sans-serif;
+}
+
+.gradient-text {
+    background: linear-gradient(135deg, #bb6995 0%, #eec8ee 50%, #8a6589 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.card-hover {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-hover:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 50px -12px rgba(108, 90, 126, 0.25);
+}
+
+.glass-effect {
+    background: rgba(17, 24, 39, 0.7);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.skeleton {
+    background: linear-gradient(90deg, #1f2937 25%, #374151 50%, #1f2937 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.genre-tag {
+    background: linear-gradient(135deg, rgba(244, 114, 182, 0.2), rgba(168, 85, 247, 0.2));
+}
+
+.score-badge {
+    background: linear-gradient(135deg, #fbbf24, #f59e0b);
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #111827;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #a855f7, #6366f1);
+    border-radius: 4px;
+}
+
+.search-glow:focus {
+    box-shadow: 0 0 30px rgba(168, 85, 247, 0.3);
+}
+
+/* =========================================
+   MODO CLARO (LIGHT THEME OVERRIDES)
+   ========================================= */
+body.light-mode {
+    background-color: #f3f4f6 !important;
+    color: #1f2937 !important;
+}
+
+body.light-mode .glass-effect {
+    background: rgba(255, 255, 255, 0.85) !important;
+    border: 1px solid rgba(0, 0, 0, 0.1) !important;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+}
+
+body.light-mode .text-white {
+    color: #111827 !important;
+}
+
+body.light-mode .text-gray-300,
+body.light-mode .text-gray-400,
+body.light-mode .text-gray-500 {
+    color: #4b5563 !important;
+}
+
+body.light-mode .bg-gray-800,
+body.light-mode .bg-gray-900,
+body.light-mode .bg-gray-900\/80 {
+    background-color: #ffffff !important;
+    border: 1px solid #e5e7eb;
+}
+
+body.light-mode .skeleton {
+    background: linear-gradient(90deg, #e5e7eb 25%, #f3f4f6 50%, #e5e7eb 75%) !important;
+    background-size: 200% 100% !important;
+}
+
+body.light-mode input {
+    color: #111827 !important;
+}
